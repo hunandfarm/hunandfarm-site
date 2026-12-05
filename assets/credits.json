@@ -1,29 +1,5 @@
 [
  {
-  "file": "assets/gayasan-ridge.jpg",
-  "media": "image",
-  "ref": "commons:59330072",
-  "title": "Gayasan",
-  "creator": "Morales9199",
-  "creatorUrl": null,
-  "date": "2017-05-27",
-  "license": "CC BY-SA 3.0",
-  "licenseCode": "by-sa",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "creditRequired": true,
-  "page": "https://commons.wikimedia.org/wiki/File:Gayasan.jpg",
-  "via": "Wikimedia Commons",
-  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gayasan.jpg/1920px-Gayasan.jpg",
-  "width": 1920,
-  "height": 1440,
-  "bytes": 337257,
-  "credit": "\"Gayasan\" by Morales9199, CC BY-SA 3.0, via Wikimedia Commons",
-  "notes": [
-   "Share-alike: an altered version (recoloured, combined with other pictures) must be shared under the same licence."
-  ],
-  "saved": "2026-10-25T13:52:56.145Z"
- },
- {
   "file": "assets/gayasan-winter.jpg",
   "media": "image",
   "ref": "commons:5737669",

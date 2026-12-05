@@ -62,7 +62,8 @@ a { color: inherit; }
 }
 .hero-photo {
   position: absolute; inset: 0; width: 100%; height: 100%;
-  object-fit: cover; filter: brightness(.62) saturate(.9);
+  object-fit: cover; object-position: 50% 45%;
+  filter: brightness(.68) saturate(.95);
   transform-origin: 50% 40%;
   animation: drift 24s var(--ease) both;
 }
@@ -106,6 +107,7 @@ a { color: inherit; }
 }
 .letter h2 { font-size: var(--step-head); margin-bottom: 8px; }
 .letter p { max-width: 36em; }
+.letter .letter-lead { font-size: var(--step-lead); font-weight: 700; line-height: 1.45; max-width: 26em; }
 .sign { font-size: var(--step-lead); font-weight: 700; margin-top: 12px; display: grid; }
 .sign span { font-size: var(--step-small); font-weight: 400; color: var(--muted); }
 .letter-stub {
@@ -250,7 +252,7 @@ a { color: inherit; }
 }
 @media (max-width: 560px) {
   .hero { padding: 16px var(--margin); }
-  .label-top span:nth-child(3) { display: none; }
+  .label h1 { font-size: 8.4vw; }
   .label-foot { grid-template-columns: 1fr; justify-items: start; }
   .label-foot .btn { width: 100%; order: -1; }
   .label-tel { justify-self: start; }

@@ -152,6 +152,8 @@ a { color: inherit; }
   mask: radial-gradient(circle 9px at calc(100% - 30px) 30px, transparent 98%, #000); /* taste-skill-ignore */
 }
 .tag img { width: 100%; height: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.tag-photos { display: grid; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); aspect-ratio: 3 / 4; overflow: hidden; }
+.tag-photos img { aspect-ratio: auto; height: 100%; min-height: 0; }
 .tag-body { padding: clamp(24px, 3vw, 40px); display: grid; align-content: start; gap: 14px; }
 .tag h3 { font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem); margin-top: 24px; }
 .tag-price strong { font-size: var(--step-head); display: block; line-height: 1.05; }
@@ -257,6 +259,8 @@ a { color: inherit; }
   .label-tel { justify-self: start; }
   .tag { grid-template-columns: 1fr; }
   .tag img { aspect-ratio: 4 / 3; height: auto; }
+  .tag-photos { grid-template-rows: none; grid-template-columns: 1fr 1fr; aspect-ratio: auto; }
+  .tag-photos img { aspect-ratio: 1 / 1; }
   .tag h3 { margin-top: 0; }
   .letter-photo img { aspect-ratio: 4 / 3; object-position: 50% 30%; }
   .letter h2 { font-size: 7.2vw; }
